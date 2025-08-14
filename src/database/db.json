@@ -1,0 +1,14 @@
+{
+    "tickets": [
+        {
+            "id": "cc6a40bb-eec4-406f-bd26-9d1eedb6812c",
+            "equipment": "Televisão",
+            "description": "Trocar toda a tela porque não está funcionando as cores.",
+            "user_name": "Reginaldo Tobias",
+            "status": "closed",
+            "created_at": "2025-08-14T09:05:50.828Z",
+            "updated_at": "2025-08-14T09:07:30.288Z",
+            "solution": "Foi trocado toda a tela e feito uma limpeza completa."
+        }
+    ]
+}
